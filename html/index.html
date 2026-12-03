@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#a40f1d" />
+    <title>Sakura | Japanese Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="splash-screen" id="splashScreen">
+        <div class="splash-logo">
+          <span>花</span><b>SAKURA</b><small>JAPANESE KITCHEN</small><i></i>
+        </div>
+      </div>
+      <header class="app-header">
+        <a class="brand" href="#inicio"
+          ><span class="brand-mark">花</span
+          ><span>SAKURA<small>JAPANESE KITCHEN</small></span></a
+        >
+        <button
+          class="language-toggle"
+          id="languageToggle"
+          aria-label="Change language"
+        >
+          PT
+        </button>
+        <button class="location" id="locationBtn">
+          <span class="pin">⌖</span><span>DELIVER TO <b>Your address</b></span
+          ><span class="chevron">⌄</span>
+        </button>
+        <button class="cart-top" id="cartJump" aria-label="View cart">
+          <svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l-1 13H6L5 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg
+          ><span id="cartCount">0</span>
+        </button>
+      </header>
+      <main id="inicio">
+        <section class="home-section" id="homeScreen">
+          <div class="promo">
+            <div class="promo-copy">
+              <span>WEEKLY SPECIAL</span>
+              <h1>A festival<br />of flavor.</h1>
+              <p>Your favorite sushi combo<br />with 20% off</p>
+              <a href="#cardapio">ORDER NOW <b>↗</b></a>
+            </div>
+            <div class="promo-image"></div>
+            <span class="promo-stamp">新鮮<br /><small>FRESH</small></span>
+          </div>
+          <div class="welcome">
+            <div>
+              <span>HELLO, WE'RE GLAD YOU'RE HERE</span>
+              <h2>What are we <em>craving?</em></h2>
+            </div>
+            <span class="open-badge"><i></i> Open</span>
+          </div>
+          <div class="categories" id="categories"></div>
+          <div class="menu-meta" id="cardapio">
+            <b id="categoryTitle">Best sellers</b
+            ><a href="#cardapio">View all <span>→</span></a>
+          </div>
+          <div class="product-grid" id="products"></div>
+        </section>
+        <section class="checkout-section" id="compra">
+          <div class="checkout-title">
+            <button class="back-button" id="backMenu" aria-label="Back to menu">
+              ←
+            </button>
+            <div>
+              <small>YOUR SELECTION</small>
+              <h2>Your cart</h2>
+            </div>
+          </div>
+          <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+              Your cart is empty. <a href="#cardapio">Browse the menu →</a>
+            </div>
+          </div>
+          <div class="delivery-card">
+            <span>⌖</span>
+            <div>
+              <small>DELIVERY ADDRESS</small
+              ><b id="addressLabel">Add your delivery address</b>
+            </div>
+            <button id="addressFocus">›</button>
+          </div>
+          <div class="payment-card">
+            <span>▣</span>
+            <div><small>PAYMENT METHOD</small><b>Choose at checkout</b></div>
+            <span>›</span>
+          </div>
+          <div class="summary">
+            <div class="summary-row">
+              <span>Subtotal</span><b id="subtotal">$0.00</b>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span><b id="delivery">$0.00</b>
+            </div>
+            <div class="summary-row total">
+              <span>Order total</span><b id="total">$0.00</b>
+            </div>
+          </div>
+          <label class="input-label" for="address">DELIVERY ADDRESS</label
+          ><input id="address" placeholder="Street, number, apartment" /><label
+            class="input-label"
+            for="payment"
+            >PAYMENT</label
+          ><select id="payment">
+            <option>Credit or debit card</option>
+            <option>Apple Pay</option>
+            <option>Cash on delivery</option></select
+          ><button class="button button-dark place-order" id="placeOrder">
+            Place order <span>→</span></button
+          ><small class="secure-note"
+            >The restaurant will confirm your order shortly.</small
+          >
+        </section>
+        <section class="profile-section" id="perfil">
+          <div class="profile-head">
+            <div class="avatar">花</div>
+            <div>
+              <small>WELCOME TO SAKURA</small>
+              <h2>Your account</h2>
+            </div>
+          </div>
+          <div class="profile-menu">
+            <button>♧ <span>My orders</span><b>›</b></button
+            ><button>♡ <span>Favorites</span><b>›</b></button
+            ><button>⌖ <span>Saved addresses</span><b>›</b></button
+            ><button>⚙ <span>Preferences</span><b>›</b></button>
+          </div>
+          <div class="profile-note">
+            Made with care, every day.<br /><small
+              >SAKURA · JAPANESE KITCHEN</small
+            >
+          </div>
+        </section>
+      </main>
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-item selected" data-screen="homeScreen">
+          <span>⌂</span>Home</button
+        ><button
+          class="nav-item"
+          data-screen="homeScreen"
+          data-scroll="cardapio"
+        >
+          <span>▦</span>Menu</button
+        ><button class="nav-item" data-screen="compra">
+          <span class="nav-cart"
+            ><svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 8h14l-1 13H6L5 8Z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg
+            ><i id="navCartCount">0</i></span
+          >Cart</button
+        ><button class="nav-item" data-screen="perfil">
+          <span>♙</span>Profile
+        </button>
+      </nav>
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+    <script src="../js/products.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/mobile.js"></script>
+    <script src="../js/language.js"></script>
+  </body>
+</html>
